@@ -9,8 +9,8 @@
 **Zero dependências de runtime.** Basta Python 3.11+ e cliente OpenSSH (presente em qualquer Linux).
 
 ```bash
-git clone https://github.com/BagualOps/adminforge-sbseg2026.git
-cd adminforge-sbseg2026
+git clone https://github.com/BagualOps/adminforge.git
+cd adminforge
 
 # Forma mais simples (sem venv, sem pip install):
 python3 -m adminforge.cli.main --version
